@@ -71,6 +71,7 @@ class ProjectContractTests(unittest.TestCase):
             "lfp-surrogate-pareto-optimization": "https://mp.weixin.qq.com/s/sKfXX74PWcs0nKF6s63UyA",
             "vibe-coding-automl-platform": "https://mp.weixin.qq.com/s/ZriyrHOQrOOoD-IMIaaKDQ",
             "severson-2019-battery-life-reproduction": "https://mp.weixin.qq.com/s/TBFrrXSTu3XAZeAS-BYlQA",
+            "aihot-battery-dual-site": "https://mp.weixin.qq.com/s/wHlOP1IzXc06iULEXZ2LJw",
         }
         article_files = sorted((ROOT / "content" / "wechat").glob("*/index.md"))
         self.assertEqual({path.parent.name for path in article_files}, set(expected))
