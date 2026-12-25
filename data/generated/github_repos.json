@@ -24,9 +24,9 @@
       "p2d",
       "surrogate-modeling"
     ],
-    "stars": 3,
+    "stars": 5,
     "forks": 2,
-    "updated_at": "2026-08-07T02:14:11Z",
+    "updated_at": "2026-12-24T03:01:27Z",
     "fork": false
   },
   {
@@ -97,9 +97,9 @@
       "battery-life-prediction",
       "machine-learning"
     ],
-    "stars": 0,
+    "stars": 2,
     "forks": 2,
-    "updated_at": "2026-06-24T02:11:18Z",
+    "updated_at": "2026-10-30T13:55:00Z",
     "fork": false
   },
   {
@@ -110,7 +110,35 @@
     "topics": [],
     "stars": 0,
     "forks": 0,
-    "updated_at": "2026-10-09T07:26:40Z",
+    "updated_at": "2026-11-05T05:41:38Z",
+    "fork": false
+  },
+  {
+    "name": "pemfrost",
+    "url": "https://github.com/JayWillow0/pemfrost",
+    "description": "Open-source Python framework for multiscale PEM fuel cell sub-zero cold-start modeling: 1D MEA DAE, 3D CL/MPL pore network, and offline/online micro-macro coupling",
+    "language": "Python",
+    "topics": [
+      "cold-start",
+      "fuel-cell",
+      "multiscale-modeling",
+      "pemfc",
+      "pore-network"
+    ],
+    "stars": 0,
+    "forks": 0,
+    "updated_at": "2026-12-25T02:08:17Z",
+    "fork": false
+  },
+  {
+    "name": "pemfrost-site",
+    "url": "https://github.com/JayWillow0/pemfrost-site",
+    "description": "Official website, bilingual docs, Example Library, and API reference for pemfrost",
+    "language": "HTML",
+    "topics": [],
+    "stars": 0,
+    "forks": 0,
+    "updated_at": "2026-12-24T04:14:39Z",
     "fork": false
   },
   {

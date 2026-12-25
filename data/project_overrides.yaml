@@ -1,4 +1,12 @@
 projects:
+  - slug: pemfrost
+    category: 电化学、多物理场与优化
+    featured: true
+    order: 5
+    curator_summary: 把燃料电池冷启动复现模型整理为可复用框架：一维膜电极瞬态模型与催化层、微孔层三维孔网络共用一套物理本构，可离线均匀化为宏观闭包或在线双向耦合，每次运行自带守恒审计与可追溯运行清单。
+    methods: [PEMFC, Stiff DAE, Pore Network, Multiscale Coupling]
+    cover: images/projects/pemfrost.jpg
+    accent: "#3B88A8"
   - slug: BatteryOptimization-NSGA-II
     category: 电化学、多物理场与优化
     featured: true
@@ -17,7 +25,7 @@ projects:
     accent: "#28536B"
   - slug: pore-network-model-application
     category: 电极结构与孔隙网络
-    featured: true
+    featured: false
     order: 30
     curator_summary: 用任意形状颗粒网络与 PNC 方法重建孔喉结构，并以物种无关接口耦合传质和反应计算。
     methods: [Pore Network, Transport, Reaction]

@@ -1,6 +1,6 @@
 # 科研示意图资产说明
 
-首页主视觉、八个策展项目封面和待策展兜底图均使用 Codex `imagegen` 生成，并以 PNG 原图保存在 `assets/images/`。Hugo 构建时自动生成 WebP 展示版本；网页只引用这些仓库内的静态资产，不在访问时请求外部图床或生成服务。
+首页主视觉、策展项目封面、子项目封面和待策展兜底图均以 3:2 横图原图保存在 `assets/images/`，长边不小于 1200 px，格式为 PNG 或 JPEG，扩展名必须与文件内容一致。首批由 Codex `imagegen` 生成，后续封面可换用其他图像模型（如 Gemini），但必须遵守下述统一风格约束。Hugo 构建时自动生成 WebP 展示版本；网页只引用这些仓库内的静态资产，不在访问时请求外部图床或生成服务。
 
 ## 统一风格约束
 
@@ -14,6 +14,7 @@
 | 文件 | 科研对象 |
 | --- | --- |
 | `assets/images/lab-hero.png` | 磷酸铁锂方形电芯剖面、颗粒电极、隔膜、离子通量、温度场与浓度场 |
+| `assets/images/projects/pemfrost.jpg` | 等距多层膜电极剖面（双极板流道、纤维扩散层、结冰催化层与膜）、放大过渡到半透明立方体内的冰堵孔网络与活性位点、跨尺度双向耦合箭头 |
 | `assets/images/projects/batteryoptimization-nsga-ii.png` | 多目标电池设计、Pareto 前沿、代理响应面与约束平面 |
 | `assets/images/projects/electrodereconstruction-matlab.png` | 多相多孔电极的体素重构与微结构体积 |
 | `assets/images/projects/pore-network-model-application.png` | 孔体、孔喉、扩散和反应路径 |
