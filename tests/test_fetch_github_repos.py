@@ -59,12 +59,17 @@ class FetchRepositoriesTests(unittest.TestCase):
         )
         self.assertEqual([item["name"] for item in result], ["Owned"])
 
+    def test_filter_excludes_project_documentation_site(self):
+        result = MODULE.filter_original(
+            [repo("pemfrost-site"), repo("pemfrost"), repo("Owned")]
+        )
+        self.assertEqual([item["name"] for item in result], ["Owned", "pemfrost"])
+
     def test_snapshot_rejects_excluded_repository(self):
-        records = MODULE.filter_original([repo("Owned")]) + [
-            repo("JayWillow0.github.io")
-        ]
-        with self.assertRaises(MODULE.SnapshotError):
-            MODULE.validate_snapshot(records)
+        for excluded in MODULE.EXCLUDED_REPOS:
+            records = MODULE.filter_original([repo("Owned")]) + [repo(excluded)]
+            with self.assertRaises(MODULE.SnapshotError):
+                MODULE.validate_snapshot(records)
 
     def test_fetch_follows_pagination(self):
         responses = iter(

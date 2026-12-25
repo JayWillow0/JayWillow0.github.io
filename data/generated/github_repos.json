@@ -131,17 +131,6 @@
     "fork": false
   },
   {
-    "name": "pemfrost-site",
-    "url": "https://github.com/JayWillow0/pemfrost-site",
-    "description": "Official website, bilingual docs, Example Library, and API reference for pemfrost",
-    "language": "HTML",
-    "topics": [],
-    "stars": 0,
-    "forks": 0,
-    "updated_at": "2026-12-24T04:14:39Z",
-    "fork": false
-  },
-  {
     "name": "pore-network-model-application",
     "url": "https://github.com/JayWillow0/pore-network-model-application",
     "description": "本项目实现了一套面向多孔催化剂颗粒的 Python 孔喉网络计算框架。几何部分基于 Ye 等人提出的任意形状颗粒网络生成与 PNC（pore-network cutting）方法；传质和反应部分重新设计为物种无关接口，并以 A301 催化剂上的高压合成氨为示例。",

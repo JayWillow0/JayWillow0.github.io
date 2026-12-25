@@ -19,8 +19,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SNAPSHOT = ROOT / "data" / "generated" / "github_repos.json"
 DEFAULT_USERNAME = "JayWillow0"
 USER_AGENT = "LiuYang-Lab-site-builder/1.0"
-# 画廊只收作品集项目；本站仓库自指，按 AGENTS.md 契约排除。
-EXCLUDED_REPOS = frozenset({"JayWillow0.github.io"})
+# 画廊只收作品集项目；本站仓库自指，pemfrost-site 是 pemfrost 的附属文档站，按 AGENTS.md 契约按名排除。
+EXCLUDED_REPOS = frozenset({"JayWillow0.github.io", "pemfrost-site"})
 
 
 class SnapshotError(RuntimeError):

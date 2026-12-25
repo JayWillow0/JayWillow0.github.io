@@ -39,7 +39,7 @@ GitHub 仓库基础信息由 `scripts/fetch_github_repos.py` 获取。人工策�
 - `cover` 是 `assets/` 下的相对路径。
 - `accent` 使用十六进制颜色。
 
-新增原创仓库会自动进入“待策展”区域。补齐覆盖数据和封面后，它会进入正式分类。本站仓库 `JayWillow0.github.io` 被 `EXCLUDED_REPOS` 按名排除，不进入快照；其余排除需求先改 AGENTS.md 契约再改脚本。
+新增原创仓库会自动进入“待策展”区域。补齐覆盖数据和封面后，它会进入正式分类。本站仓库 `JayWillow0.github.io` 和 pemfrost 的文档站 `pemfrost-site` 被 `EXCLUDED_REPOS` 按名排除，不进入快照；其余排除需求先改 AGENTS.md 契约再改脚本。
 
 ## 新增页面
 
