@@ -1,8 +1,15 @@
 ---
 title: 关于 LiuYang
-description: 个人背景、研究方向、发表论文与工作方法。
+description: 个人背景、研究方向、近期工作、发表论文与工作方法。
 layout: lab-about
 aside: false
+recent_works:
+  - name: pemfrost 框架
+    url: https://jaywillow0.github.io/pemfrost-site/
+    summary: 燃料电池冷启动复现框架 pemfrost：模型结构、复现路径与可追溯运行记录。
+  - name: BatHot Acad
+    url: https://acad.jaywillowlab9.top/
+    summary: 个人文献资讯站：电池研究论文、数据集与开源工具的每日精选。
 ---
 
 LiuYang，储能电池领域的电化学与算法工程师，主要从事电池电化学与热行为、寿命预测、机器学习算法、Vibe Coding 及科研软件工程化相关工作。
@@ -20,6 +27,10 @@ LiuYang，储能电池领域的电化学与算法工程师，主要从事电池�
 - 电池寿命预测、机器学习与深度学习
 - Vibe Coding 与 Coding Agent 工程实践
 - 科研算法的工程化与可复现实现
+
+## 近期工作
+
+{{< recent-works >}}
 
 ## 发表论文
 

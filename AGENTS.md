@@ -38,6 +38,8 @@
 
 公众号条目只保存公开元数据、人工摘要与原文链接，不复制公众号全文；`external_url` 必须是 `https://mp.weixin.qq.com/` 原文地址。
 
+关于页面正文保持 Markdown 可直接修改；「近期工作」栏通过 front matter 可选数组 `recent_works` 驱动，数组项字段固定为 `name`、`url`、`summary`，在正文中以 `{{< recent-works >}}` shortcode 渲染（数据取自本页 front matter，正文不逐条硬编码链接）。`url` 必须为 HTTPS，渲染为新标签页并带 `rel="noopener noreferrer"`。
+
 项目人工覆盖字段固定为：`slug`、`category`、`featured`、`order`、`curator_summary`、`methods`、`cover`、`accent`。聚合型仓库可增加可选的 `subprojects` 数组，数组项字段固定为：`slug`、`title`、`kicker`、`status`、`curator_summary`、`methods`、`cover`、`path`、`accent`；`path` 必须是该子项目在仓库默认分支下的相对目录，不保存本地绝对路径。
 
 ## 实现纪律

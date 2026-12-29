@@ -1,0 +1,11 @@
+{{ with .Page.Params.recent_works }}
+<div class="recent-works">
+  {{ range . }}
+  <a class="recent-work" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+    <span class="recent-work__name">{{ .name }}</span>
+    <span class="recent-work__domain">{{ (urls.Parse .url).Host }} &#8599;</span>
+    <span class="recent-work__summary">{{ .summary }}</span>
+  </a>
+  {{ end }}
+</div>
+{{ end }}

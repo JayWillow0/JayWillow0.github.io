@@ -591,6 +591,24 @@ i.fa-hashtag::before { content: "#"; }
 .about-content { padding: 0; }
 .about-content > p:first-child { margin-top: 0; color: var(--lab-ink); font-family: var(--lab-serif); font-size: 1.45rem; line-height: 1.8; }
 .about-content h2 { margin: 52px 0 18px; padding-top: 18px; border-top: 1px solid var(--lab-line); font-size: 1.75rem; }
+.recent-works { display: grid; gap: 12px; }
+.recent-work {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-content: center;
+  row-gap: 6px;
+  column-gap: 18px;
+  padding: 16px 18px;
+  border: 1px solid var(--lab-line);
+  border-left: 3px solid var(--lab-copper);
+  border-radius: 2px;
+  background: var(--lab-paper-raised);
+  transition: transform var(--lab-ease), border-color var(--lab-ease), box-shadow var(--lab-ease);
+}
+.recent-work:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--lab-copper) 55%, var(--lab-line)); box-shadow: 0 16px 36px color-mix(in srgb, var(--lab-ink) 10%, transparent); }
+.recent-work__name { color: var(--lab-ink); font-family: var(--lab-serif); font-size: 1.12rem; line-height: 1.4; }
+.recent-work__domain { align-self: center; color: var(--lab-cyan); font-family: var(--lab-mono); font-size: .68rem; letter-spacing: .04em; white-space: nowrap; }
+.recent-work__summary { grid-column: 1 / -1; color: var(--lab-graphite); font-size: .9rem; line-height: 1.75; }
 .about-content p,
 .about-content li { font-size: 1rem; line-height: 1.9; }
 .about-content ol { margin: 28px 0 0; padding: 0; list-style: none; counter-reset: publication; }
@@ -743,6 +761,8 @@ i.fa-hashtag::before { content: "#"; }
   .github-index-callout { padding: 28px; }
   .about-layout { grid-template-columns: 1fr; }
   .about-identity { position: static; display: grid; grid-template-columns: 84px 1fr; column-gap: 18px; }
+  .recent-work { grid-template-columns: minmax(0, 1fr); row-gap: 4px; }
+  .recent-work__domain { align-self: start; white-space: normal; }
   .about-identity small { grid-column: 2; }
   .about-content ol > li { padding-left: 42px; }
   .lab-empty { padding: 28px 22px; }
@@ -753,6 +773,7 @@ i.fa-hashtag::before { content: "#"; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
   .project-card:hover,
   .project-subcard:hover,
+  .recent-work:hover,
   .wechat-card:hover .wechat-card__cover img,
   .lab-button:hover { transform: none; }
 }
