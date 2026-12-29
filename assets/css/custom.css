@@ -585,7 +585,7 @@ i.fa-hashtag::before { content: "#"; }
 
 .about-layout { display: grid; grid-template-columns: 270px minmax(0, 760px); gap: clamp(50px, 8vw, 120px); align-items: start; }
 .about-identity { position: sticky; top: 110px; padding-top: 18px; border-top: 3px solid var(--lab-copper); }
-.about-identity__mark { display: grid; width: 84px; height: 84px; place-items: center; color: #fff; background: var(--lab-blue); font-family: var(--lab-serif); font-size: 2rem; }
+.about-identity__avatar { display: block; width: 84px; height: 84px; object-fit: cover; background: var(--lab-blue); }
 .about-identity p { margin: 18px 0 10px; font-family: var(--lab-serif); font-size: 1.4rem; }
 .about-identity small { color: var(--lab-graphite); font-family: var(--lab-mono); font-size: .66rem; line-height: 1.8; letter-spacing: .04em; }
 .about-content { padding: 0; }
