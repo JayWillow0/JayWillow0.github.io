@@ -23,6 +23,7 @@
 | `assets/images/projects/nature-energy2019.png` | 早期循环曲线、方差特征与寿命分布复现 |
 | `assets/images/projects/paper-reproduce.png` | 论文、数据、计算网格和结果对齐验证流程 |
 | `assets/images/projects/ml-dev.png` | 科研数据、特征处理、训练、验证与实验部署链路 |
+| `assets/images/projects/bathot.jpg` | 方形电芯与环绕的信息卡片云、评分漏斗、事件簇与双日报板 |
 | `assets/images/projects/project-fallback.png` | 未策展科研仓库的通用工程对象与测量场 |
 
 更新图片时，保持相同构图、色彩和禁止项；生成后复制到上述稳定路径，不直接引用生成目录。

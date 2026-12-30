@@ -1,5 +1,16 @@
 [
   {
+    "name": "BatHot",
+    "url": "https://github.com/JayWillow0/BatHot",
+    "description": "电池行业双站情报系统：自动采集信源 → 模型评分精选 → 事件聚簇 → 每日日报。基于开源框架 KKKKhazix/AIHOT 改造，一个 git 仓库承载两个分站，Docker Compose 部署。",
+    "language": "TypeScript",
+    "topics": [],
+    "stars": 0,
+    "forks": 0,
+    "updated_at": "2026-12-29T23:45:24Z",
+    "fork": false
+  },
+  {
     "name": "BatteryAging_matlab",
     "url": "https://github.com/JayWillow0/BatteryAging_matlab",
     "description": "本仓库是利用Matlab实现锂电池日历&循环老化的程序，程序主要参考文献：Paul Gasper et al 2021 J. Electrochem. Soc. 168 020502 & Paul Gasper et al 2022 J. Electrochem. Soc. 169 080518.",

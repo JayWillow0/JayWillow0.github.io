@@ -107,3 +107,11 @@ projects:
     methods: [Django, Celery, ML Pipeline]
     cover: images/projects/django-ml-platform.png
     accent: "#B65C32"
+  - slug: BatHot
+    category: 科研复现与工程化
+    featured: false
+    order: 95
+    curator_summary: 把分散在 RSS、OpenAlex、GitHub 等处的电池产业与学术信源，经两套五维加权 LLM 评分和事件聚簇整理成每日日报；基于开源 AIHOT 框架改造为双分站。
+    methods: [TypeScript, LLM Scoring, Event Clustering, Docker Compose]
+    cover: images/projects/bathot.jpg
+    accent: "#3B88A8"
