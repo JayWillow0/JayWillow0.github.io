@@ -22,7 +22,11 @@
 | `assets/images/projects/batteryaging-matlab.png` | SEI、生物质颗粒裂纹、锂库存损失与容量衰减 |
 | `assets/images/projects/nature-energy2019.png` | 早期循环曲线、方差特征与寿命分布复现 |
 | `assets/images/projects/paper-reproduce.png` | 论文、数据、计算网格和结果对齐验证流程 |
+| `assets/images/projects/paper-reproduce-te-method.png` | 手绘工程插画：圆柱电池剖面、三种验证协议并排对比的充电曲线束与残差散点 |
+| `assets/images/projects/paper-reproduce-trsim.png` | 手绘工程插画：六电池模组热失控由触发电芯向邻侧传播、等温线面板与逐电池温升峰 |
+| `assets/images/projects/paper-reproduce-pemfc-cold-start.png` | 手绘工程插画：膜电极多层展开剖面、水滴与冰晶跨层输运、贯穿的电流线 |
 | `assets/images/projects/ml-dev.png` | 科研数据、特征处理、训练、验证与实验部署链路 |
+| `assets/images/projects/django-ml-platform.png` | 数据面板与预处理模块、服务器机架、四类模型立方体、评估图表与对比面板 |
 | `assets/images/projects/bathot.jpg` | 方形电芯与环绕的信息卡片云、评分漏斗、事件簇与双日报板 |
 | `assets/images/projects/project-fallback.png` | 未策展科研仓库的通用工程对象与测量场 |
 
